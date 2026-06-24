@@ -1,0 +1,201 @@
+/* إعدادات عامة لتصميم فخم ونظيف */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+
+body {
+    background-color: #fcfbf9; /* لون كريمي ناعم جداً وفخم */
+    color: #1a1a1a;
+}
+
+/* الهيدر الفخم */
+header {
+    background-color: #111111; /* أسود ملكي */
+    display: table;
+    width: 100%;
+    padding: 25px 8%;
+    border-bottom: 1px solid #c5a880; /* خط ذهبي نحيف */
+}
+
+.logo {
+    display: table-cell;
+    font-size: 22px;
+    font-weight: bold;
+    color: #c5a880; /* لون ذهبي راقي */
+    letter-spacing: 2px;
+    vertical-align: middle;
+}
+
+nav {
+    display: table-cell;
+    text-align: center;
+    vertical-align: middle;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    margin: 0 15px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: #c5a880; /* يتغير للذهبي عند التمرير */
+}
+
+.lang-btn {
+    display: table-cell;
+    background: transparent;
+    color: #c5a880;
+    border: 1px solid #c5a880;
+    padding: 8px 16px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: right;
+    vertical-align: middle;
+}
+
+.lang-btn:hover {
+    background-color: #c5a880;
+    color: #111111;
+}
+
+/* البانر الرئيسي الفخم مع تظليل خلفية سوداء */
+.hero-section {
+    background-color: #1a1a1a;
+    position: relative;
+    padding: 120px 20px;
+    text-align: center;
+    border-bottom: 1px solid #c5a880;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-size: 38px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: 300;
+}
+
+.hero-section p {
+    font-size: 16px;
+    color: #c5a880;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+/* صندوق الفلترة التفاعلي */
+.filter-container {
+    background: #ffffff;
+    padding: 12px;
+    border: 1px solid #c5a880;
+    display: inline-block;
+}
+
+.filter-container select {
+    padding: 10px 20px;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    background: #ffffff;
+    color: #1a1a1a;
+}
+
+.filter-container button {
+    background-color: #111111;
+    color: #c5a880;
+    border: 1px solid #c5a880;
+    padding: 10px 25px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.filter-container button:hover {
+    background-color: #c5a880;
+    color: #111111;
+}
+
+/* شبكة كروت العقارات */
+.properties-container {
+    padding: 60px 8%;
+}
+
+.properties-grid {
+    display: table;
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 30px;
+}
+
+.property-card {
+    display: table-cell;
+    background: #ffffff;
+    width: 33.33%;
+    border: 1px solid #e5e0da;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    vertical-align: top;
+    transition: transform 0.3s;
+}
+
+.property-card:hover {
+    border-color: #c5a880; /* الإطار يقلب ذهبي عند وضع الماوس */
+}
+
+.property-info {
+    padding: 25px;
+}
+
+.property-tag {
+    font-size: 11px;
+    color: #c5a880;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.property-info h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #111111;
+    font-weight: 400;
+}
+
+.property-price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #f0eae1;
+    padding-bottom: 15px;
+}
+
+.whatsapp-btn {
+    display: block;
+    text-align: center;
+    background-color: #111111;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    border: 1px solid #111111;
+    transition: all 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background: transparent;
+    color: #1a1a1a;
+    border-color: #c5a880;
+}

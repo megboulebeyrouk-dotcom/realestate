@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="mainHtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAISON LUXE | العقارات الفاخرة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الهيدر الفخم -->
+    <header>
+        <div class="logo">MAISON LUXE</div>
+        <nav id="navLinks">
+            <a href="#" class="active">الرئيسية</a>
+            <a href="#">العقارات</a>
+            <a href="#">خدماتنا</a>
+        </nav>
+        <!-- زر تغيير اللغة السريع -->
+        <button class="lang-btn" onclick="toggleLanguage()" id="langBtn">English</button>
+    </header>
+
+    <!-- البانر الرئيسي -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 id="heroTitle">عقارات استثنائية لحياة فاخرة</h1>
+            <p id="heroSub">نقدم لك أرقى الفيلات والتصاميم المعمارية الحديثة</p>
+            
+            <!-- أدوات التصفية والبحث -->
+            <div class="filter-container">
+                <select id="typeFilter">
+                    <option value="all">كل العقارات / All Properties</option>
+                    <option value="villa">فيلات ملكية / Royal Villas</option>
+                    <option value="apartment">شقق فاخرة / Luxury Apartments</option>
+                </select>
+                <button onclick="filterProperties()" id="filterBtn">تصفية العقارات</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم شبكة العقارات -->
+    <section class="properties-container">
+        <div class="properties-grid" id="propertiesGrid">
+            <!-- الكروت الفخمة سيتم توليدها تلقائياً بالجافاسكريبت -->
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
